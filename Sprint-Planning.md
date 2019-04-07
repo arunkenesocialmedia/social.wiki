@@ -9,13 +9,11 @@
 ### Arun: Product Owner
 ### Kene: Scrum Master
 
+
 ## User Stories:
 
-1.
-
-2.
-
-3.
-
+* a
+a
+a
 
 ## Projected Burndown Chart:
