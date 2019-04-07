@@ -9,7 +9,6 @@
 
 ## Sprint Backlog:
 * As a private individual, I want to be able to control who sees my personal information and posts.
- * a
 * a
 
 ## Projected Burndown Chart:
