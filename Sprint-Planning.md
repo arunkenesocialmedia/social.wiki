@@ -13,7 +13,6 @@
 ## User Stories:
 
 * a
-a
-a
+* a
 
 ## Projected Burndown Chart:
