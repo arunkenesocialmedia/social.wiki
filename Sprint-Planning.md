@@ -8,7 +8,8 @@
 ### **Kene:** Scrum Master
 
 ## Sprint Backlog:
-* As a private individual, I want to be able to control who sees my personal information and posts.
-* a
+* As a private individual, I want to be able to control who sees my personal information and posts so I feel secure and safe.
+* As a user who takes many photos/videos, I want to post multimedia files/links so that my friends can visually experience cool events in my life.
+* 
 
 ## Projected Burndown Chart:
