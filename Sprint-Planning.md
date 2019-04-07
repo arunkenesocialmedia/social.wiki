@@ -1,11 +1,11 @@
-# Sprint Planning
+**# Sprint Planning**
 
 ### April 4, 2019
 ### Present: Arun & Kene
 
 ## Roles:
-### Arun: Product Owner
-### Kene: Scrum Master
+### **Arun:** Product Owner
+### **Kene:** Scrum Master
 
 ## User Stories:
 * a
