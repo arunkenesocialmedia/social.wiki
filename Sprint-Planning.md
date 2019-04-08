@@ -4,8 +4,8 @@
 ### Present: Arun & Kene
 
 ## Roles:
-### **Arun:** Product Owner
-### **Kene:** Scrum Master
+### **Arun:** Scrum Master
+### **Kene:** Product Owner
 
 ## Sprint Backlog:
 * As a private individual, I want to be able to control who sees my personal information and posts so I feel secure and safe.
