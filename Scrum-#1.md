@@ -1,4 +1,4 @@
-![](Screen Shot 2019-03-18 at 12.15.51 AMScreen Shot 2019-03-18 at 12.15.51 AM)# **Sprint Planning**
+# **Sprint Planning**
 
 ### April 8, 2019
 ### Present: Arun & Kene
