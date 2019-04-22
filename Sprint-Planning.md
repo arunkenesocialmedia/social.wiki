@@ -2,9 +2,13 @@
 
 ### April 4, 2019
 ### Location: Upper Canada College Computer Science Room 001
-### Attendance: 
-### Arun ✓
-### Kene ✓
+
+### Attendees
+
+```diff
++ Arun ✓
++ Kene ✓
+```
 
 ## Roles:
 ### **Arun:** Scrum Master
