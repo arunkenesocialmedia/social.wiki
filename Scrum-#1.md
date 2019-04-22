@@ -5,7 +5,7 @@
 ```diff
 Attendees
 + Arun
-- Kene
++ Kene
 ```
 
 ## Roles:
