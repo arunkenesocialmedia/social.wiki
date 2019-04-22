@@ -1,11 +1,10 @@
 # **Sprint Planning**
 
 ### April 8, 2019
-###
+###Attendees
 ```diff
-Attendees
- + ##Arun
- + ##Kene
+ + Arun
+ + Kene
 ```
 
 ## Roles:
