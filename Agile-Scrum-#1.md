@@ -34,5 +34,5 @@ Kene:
 
 ### Timeline
 * Sprint Review and Restrospective: Friday April 29th, 2019 
-* Remaining Scrums: **4**  
+* Remaining Scrums: **5**  
 
