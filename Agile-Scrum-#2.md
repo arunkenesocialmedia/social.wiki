@@ -1,6 +1,7 @@
 # Agile Scrum #2
 
 ### April 10, 2019
+### Location: Upper Canada College Computer Science Room 001
 ### Attendees
 
 ```diff
