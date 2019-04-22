@@ -1,4 +1,4 @@
-# ** Agile Scrum #1**
+# ** Agile Scrum #1 **
 
 ### April 8, 2019
 ### Attendees
