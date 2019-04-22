@@ -4,8 +4,8 @@
 ### Attendees
 
 ```diff
-+ Arun
-+ Kene
++ Arun ✓✔
++ Kene ✓✔
 ```
 
 ## Roles:
@@ -16,3 +16,9 @@
 *  
 
 ## Projected Burndown Chart:
+
+
+### Timeline
+* Sprint Review and Restrospective: Friday April 29th, 2019 
+* Remaining Scrums: **4**  
+
