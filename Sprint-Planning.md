@@ -27,9 +27,8 @@
 
 ## Projected Burndown Chart:
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-dfsdf  
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+
+
+### Timeline
+* Sprint Review and Restrospective: Friday April 29th, 2019 
+* Remaining Scrums: **4**  
