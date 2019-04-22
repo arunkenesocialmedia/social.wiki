@@ -21,6 +21,7 @@ Arun:
 - Add post multimedia options for users
 
 Kene:
+
 - Work on the sign in/out page
 - Work on improving the sites CSS
 - Come up with a logo and theme for the website
