@@ -4,8 +4,8 @@
 ### Attendees
 
 ```diff
-+ Arun ✔
-+ Kene ✔
++ Arun ✓
++ Kene ✓
 ```
 
 ## Roles:
