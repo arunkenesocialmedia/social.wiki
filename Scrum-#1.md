@@ -1,4 +1,4 @@
-# **Sprint Planning**
+# **Scrum #1**
 
 ### April 8, 2019
 ### Attendees
