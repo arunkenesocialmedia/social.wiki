@@ -1,7 +1,10 @@
 # **Sprint Planning**
 
 ### April 4, 2019
-### Present: Arun & Kene
+### Location: Upper Canada College Computer Science Room 001
+### Attendance: 
+### Arun ✓
+### Kene ✓
 
 ## Roles:
 ### **Arun:** Scrum Master
@@ -15,3 +18,10 @@
 *As an individual who loves aesthetics, I want to have a colourful and vibrant sign in/out page so that I can be visually satisfied. 
 
 ## Projected Burndown Chart:
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+dfsdf  
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
