@@ -2,9 +2,10 @@
 
 ### April 8, 2019
 ### Attendees
+
 ```diff
- + Arun
- + Kene
++ Arun
++ Kene
 ```
 
 ## Roles:
