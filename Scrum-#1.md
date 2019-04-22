@@ -1,7 +1,7 @@
 # **Sprint Planning**
 
 ### April 8, 2019
-###Attendees
+### Attendees
 ```diff
  + Arun
  + Kene
