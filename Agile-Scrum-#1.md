@@ -14,11 +14,14 @@
 
 ## Sprint Backlog:
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| User Story                    | Tasks         |Scrum 1||Scrum 2||Scrum 3||Scrum 4||Scrum 5|
+| -------------                 |:-------------:| -----:|| -----:|| -----:|| -----:|| -----:|
+|As a private individual, I want 
+to be able to control who sees 
+my personal information and posts 
+so I feel secure and safe.  | right-aligned | -----:|| -----:|| -----:|| -----:|| -----:|
+| col 2 is      | centered      |   $12 || -----:|| -----:|| -----:|| -----:|
+| zebra stripes | are neat      |    $1 || -----:|| -----:|| -----:|| -----:|
 
 ## Projected Burndown Chart:
 
