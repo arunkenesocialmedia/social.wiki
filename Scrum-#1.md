@@ -7,7 +7,7 @@
 ### **Arun:** Scrum Master
 ### **Kene:** Product Owner
 ```diff
-+ r
+ r
 ```
 ## Sprint Backlog:
 *  
