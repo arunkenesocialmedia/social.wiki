@@ -14,6 +14,9 @@
 ### **Kene:** Product Owner
 
 ## Agenda
+
+# Not in Class, Not a Problem. 
+
 ### Views from the Bus
 ![](https://lh3.googleusercontent.com/GDQHW7kqvsZlGGrfSHlY0FKYSDl4Y9vTtu5tmuSs72hdHB0SEQAubEsJ35gdrSC09xbu0hLblCEMLxgdHQVr-Djwj6CzQ0zKS5uCkNUFi49B7KHuX7edeR1dnZgIvAgQ904JybgLf3D_oPcH2jdfNCMzPRc_dJg3FwZ8TbUzQzwdd6PdXZn0m7JgqwIEkB0HoyqZBRu46PB298r6VFYfoUbuQo96SXG_UInURX_NGQJk1Ub0_dBxjSgpIh1AxwDf0FLyYOTLfyde-N8On-emKwQaGi4LbFOKbbVOCLcWzuBFmtTkvU9gIPm1QSwIQSZEX1XE0snME5j3NZZtAabiUj_hXXSSG0YaZfbUaIxSSxlI368jjMvJHqPeF1HGxVL4a_P_cSJ3Oeh1rR7IeEHOOYmOsuej_VguWVFZcqugr_QGrITw_-Hj8Iwv8ji2nFWjcMvEIU0wRPYGLwRK0gNDjEht-YPmvWnPkC__pXMpBvBh1tlmbquI2bSHdK15B-ettWvSegcE5psFsNP-NEtnbjMnwSEwzdvuKB886AAcnclJq3ObKDWGOUCaF7jgupmMyGtHBwU2dDwWZmyPNRLvkdkdqYMI7guItYqPVsj3nH7UVEh8GYVyydGd8OQBoqC5TIHvJS87MHN7MEg4olyqObFieAcPFfg=w1094-h820-no)
 ### Selfie from the bus - Arun is nearby :)
