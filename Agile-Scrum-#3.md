@@ -21,14 +21,12 @@
 
 Arun: 
 
-- Work on settings and the modal box overlay
-- Add post multimedia options for users
+- 
 
 Kene:
 
-- Work on the sign in/out page
-- Work on improving the sites CSS
-- Come up with a logo and theme for the website
+- Work on Facebook Login
+- Align crystals and words on the sign in page
 
 ## Sprint Backlog:
 
