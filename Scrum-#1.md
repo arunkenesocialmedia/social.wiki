@@ -4,8 +4,8 @@
 ###
 ```diff
 Attendees
-## + Arun
-## + Kene
+ + ##Arun
+ + ##Kene
 ```
 
 ## Roles:
