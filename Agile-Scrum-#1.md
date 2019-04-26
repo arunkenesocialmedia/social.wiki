@@ -15,7 +15,6 @@
 
 ## Agenda
 ![](IMG_20190408_112848332.jpg)
-
 Arun: 
 
 - Work on settings and the modal box overlay
