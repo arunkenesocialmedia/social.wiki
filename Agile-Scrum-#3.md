@@ -24,7 +24,8 @@
 
 Arun: 
 
-- 
+- Work on adding the page for the Books
+- Add search options
 
 Kene:
 
