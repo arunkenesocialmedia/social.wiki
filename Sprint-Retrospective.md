@@ -21,5 +21,14 @@
 
 ![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-26%20at%2012.39.53%20AM.png)
 
+## Things We Did Good:
+- Cooperation
+- Working Outside of Class to Keep on Track
+- Focusing on Each of Our Strengths
+- Staying on Task in Scrums
+
+## Things We Could Improve:
+- Hitting the Ground Running
+
 ### Timeline
 * IT'S TIME!!!
