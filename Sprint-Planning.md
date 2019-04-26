@@ -19,17 +19,14 @@
 
 
 ## Product Backlog
+![](https://github.com/arunkenesocialmedia/social/blob/master/IMG_20190426_002806183.jpg)
 
 
-## Sprint Backlog:
-* As a private individual, I want to be able to control who sees my personal information and posts so I feel secure and safe.
-* As a user who takes many photos/videos, I want to post multimedia files/links so that my friends can visually experience cool events in my life.
-* As a young individual who is inexperienced with social media, I want a visually appealing user interface so that it is easy to navigate so that I can intuitively use the platform.
-* As an individual who does not have a Google account, I want to be able to sign in using a personal username/password or using Facebook, so I can always access the full capabilities of the website.
-*As an individual who loves aesthetics, I want to have a colourful and vibrant sign in/out page so that I can be visually satisfied. 
+## Product and Sprint Backlogs:
+* https://docs.google.com/document/d/1Ng4Pm7aFpsid45Ks5BIS58nOCmBzgyDob4aVdhaHpvU/edit
 
 ## Projected Burndown Chart:
-
+![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-26%20at%2012.24.30%20AM.png)
 
 
 ### Timeline
