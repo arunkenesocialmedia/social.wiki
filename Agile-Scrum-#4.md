@@ -26,6 +26,8 @@ Kene:
 - Facebook Log-in
 - Username/Password
 
+## Blocking Issues:
+- Facebook Login
 
 ## Burndown Chart:
 ![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-26%20at%2012.34.55%20AM.png)
