@@ -32,6 +32,9 @@ Kene:
 - Work on Facebook Login
 - Align crystals and words on the sign in page
 
+## Completed
+- Work on adding the page for the Books
+
 ## Blocking Issues:
 - Facebook Login
 
