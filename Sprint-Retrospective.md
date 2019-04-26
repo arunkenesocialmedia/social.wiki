@@ -30,5 +30,10 @@
 ## Things We Could Improve:
 - Hitting the Ground Running
 
+## Future Ideas:
+- Individual Sign-in Page
+- Mobile Compatability
+- Book Specific Chats + Rating
+
 ### Timeline
 * IT'S TIME!!!
