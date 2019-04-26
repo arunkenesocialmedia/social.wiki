@@ -26,9 +26,9 @@ Kene:
 - Wiki and Agile components
 - Photos for book series and slideshow 
 
-## Sprint Backlog:
 
-## Projected Burndown Chart:
+## Burndown Chart:
+![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-26%20at%2012.25.34%20AM.png)
 
 
 ### Timeline
