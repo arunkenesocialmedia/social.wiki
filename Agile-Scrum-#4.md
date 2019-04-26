@@ -26,6 +26,9 @@ Kene:
 - Facebook Log-in
 - Username/Password
 
+## Completed
+- Chat pop-up
+
 ## Blocking Issues:
 - Facebook Login
 
