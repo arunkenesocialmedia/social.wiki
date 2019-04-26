@@ -32,9 +32,9 @@ Kene:
 - Work on Facebook Login
 - Align crystals and words on the sign in page
 
-## Sprint Backlog:
 
 ## Projected Burndown Chart:
+![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-26%20at%2012.25.09%20AM.png)
 
 
 ### Timeline
