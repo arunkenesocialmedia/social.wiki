@@ -29,6 +29,10 @@ Kene:
 - Find our crystal icon
 - Create a suitable colour scheme
 
+## Completed
+- Find our crystal icon
+- Create a suitable colour scheme
+
 ## Blocking Issues
 - Facebook Login
 
