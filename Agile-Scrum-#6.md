@@ -14,15 +14,17 @@
 ### **Kene:** Product Owner
 
 ## Agenda
-![]()
+![](https://github.com/arunkenesocialmedia/social/blob/master/IMG_20190424_142447545.jpg)
 
 Arun: 
 
-- 
+- Work on adding friends
+- Book Selection
 
 Kene:
 
-- 
+- Wiki and Agile components
+- Photos for book series and slideshow 
 
 ## Sprint Backlog:
 
@@ -30,5 +32,5 @@ Kene:
 
 
 ### Timeline
-* Sprint Review and Restrospective: Friday April 29th, 2019 
+* Sprint Review and Retrospective: Friday April 29th, 2019 
 * Remaining Scrums: **0**  
