@@ -14,7 +14,7 @@
 ### **Kene:** Product Owner
 
 ## Agenda
-![](IMG_20190408_112848332.jpg)
+![](https://github.com/arunkenesocialmedia/social/blob/master/IMG_20190408_112848332.jpg)
 Arun: 
 
 - Work on settings and the modal box overlay
