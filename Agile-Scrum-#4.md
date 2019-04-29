@@ -20,17 +20,23 @@ Arun:
 
 - Chat pop-up
 - Make a changeable Profile
+- Make Homepage
+- Loaders
 
 Kene:
 
 - Facebook Log-in
 - Username/Password
+- Start Presentation
 
 ## Completed
 - Chat pop-up
+- Created Presentation / Template
+- Made Simple Homepage
+- Added Loaders
 
 ## Blocking Issues:
-- Facebook Login
+- Facebook & Password Login
 
 ## Burndown Chart:
 ![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-26%20at%2012.34.55%20AM.png)
