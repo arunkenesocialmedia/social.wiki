@@ -27,11 +27,9 @@ Kene:
 
 - Facebook Log-in
 - Username/Password
-- Start Presentation
 
 ## Completed
 - Chat pop-up
-- Created Presentation / Template
 - Made Simple Homepage
 - Added Loaders
 
