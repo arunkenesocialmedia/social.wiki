@@ -19,9 +19,9 @@
 Arun: 
 
 - Revamp tweet system
-- Add Reply System
-- Add like System
-- Specialized chat
+- Add Username/Password Login
+- Create Modal Chat Box
+- Create consistent CSS theme for buttons, borders, etc
 
 Kene:
 
