@@ -18,9 +18,9 @@
 
 Arun: 
 
-- Homepage
-- like/Reply
-- Bio/Reply
+- Improve Modal Chat
+- Create a Personal Rating System
+- Profile Customization
 
 
 Kene:
