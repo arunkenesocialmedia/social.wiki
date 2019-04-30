@@ -27,9 +27,9 @@ Kene:
 - Come up with a logo and theme for the website
 
 ## Completed
-- Add post multimedia options for users
-- Work on improving the sites CSS
-- Come up with a logo and theme for the website
+- Add post multimedia options for users (On-Time)
+- Work on improving the sites CSS (On-Time)
+- Come up with a logo and theme for the website (On-Time)
 
 ## Burndown Chart:
 ![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-26%20at%2012.31.31%20AM.png)
