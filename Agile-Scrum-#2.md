@@ -39,7 +39,7 @@ Kene:
 - Facebook/Site Login
 
 ## Projected Burndown Chart:
-![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-26%20at%2012.25.00%20AM.png)
+![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-30%20at%2012.44.31%20AM.png)
 
 ### Timeline
 * Sprint Review and Retrospective: Friday April 29th, 2019 
