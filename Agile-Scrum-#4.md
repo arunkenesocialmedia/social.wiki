@@ -32,6 +32,7 @@ Kene:
 - Modal Chat
 - Made Simple Homepage
 - Added Loaders
+- Customizable Profile
 
 ## Blocking Issues:
 - Facebook & Password Login
