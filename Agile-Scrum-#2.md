@@ -21,6 +21,7 @@ Arun:
 - Revamp tweet system
 - Add Username/Password Login
 - Create consistent CSS theme for buttons, borders, etc
+- Navigation Bar
 
 Kene:
 
@@ -29,9 +30,10 @@ Kene:
 - Create a suitable colour scheme
 
 ## Completed
-- Find our crystal icon
-- Collapsable Chat
-- Create a suitable colour scheme
+- Find our crystal icon (On-Time)
+- Collapsable Chat (On-TIme)
+- Implement a suitable colour scheme (Late)
+- Navigation Bar (Early)
 
 ## Blocking Issues
 - Facebook/Site Login
