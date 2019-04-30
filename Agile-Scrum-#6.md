@@ -19,7 +19,7 @@
 Arun: 
 
 - Work on adding friends
-- Book ratings
+- Book ratings (CSS Imrpovements)
 - Slideshow
 
 Kene:
