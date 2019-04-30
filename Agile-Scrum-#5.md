@@ -26,7 +26,13 @@ Arun:
 Kene:
 
 - About page for the creators
-- CSS and website style
+- CSS final details
+
+## Completed:
+- CSS details
+- About Page
+- Improved Modal Chat
+- Profile Customization
 
 ## Blocking Issues:
 - Profile Changing
