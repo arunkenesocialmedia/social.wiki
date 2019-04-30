@@ -18,10 +18,10 @@
 
 Arun: 
 
-- Chat pop-up
-- Make a changeable Profile
-- Make Homepage
-- Loaders
+- Chat pop-up that does not take up space on the screen until a button is clicked
+- Make a changeable Profile for users to customize their display information
+- Make Homepage to direct users before entering chat page
+- Loaders that appear prior to page loading
 
 Kene:
 
@@ -29,7 +29,7 @@ Kene:
 - Username/Password
 
 ## Completed
-- Chat pop-up
+- Modal Chat
 - Made Simple Homepage
 - Added Loaders
 
