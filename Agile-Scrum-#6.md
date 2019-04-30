@@ -29,11 +29,10 @@ Kene:
 - Slideshow 
 
 ## Completed:
-- Book ratings
+- Book Series Photos
+- Wiki
+- Friends
 - Slideshow Slides finished
-
-## Blocking Issues:
-- Book Opening
 
 ## Burndown Chart:
 ![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-26%20at%2012.25.34%20AM.png)
