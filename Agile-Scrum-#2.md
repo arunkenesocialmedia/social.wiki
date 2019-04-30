@@ -20,7 +20,6 @@ Arun:
 
 - Revamp tweet system
 - Add Username/Password Login
-- Create Modal Chat Box
 - Create consistent CSS theme for buttons, borders, etc
 
 Kene:
