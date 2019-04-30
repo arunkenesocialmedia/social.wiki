@@ -42,7 +42,7 @@ Kene:
 - Facebook Login
 
 ## Projected Burndown Chart:
-![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-26%20at%2012.25.09%20AM.png)
+![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-30%20at%2012.44.39%20AM.png)
 
 
 ### Timeline
