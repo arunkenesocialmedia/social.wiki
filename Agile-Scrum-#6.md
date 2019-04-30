@@ -19,12 +19,18 @@
 Arun: 
 
 - Work on adding friends
-- Book Selection
+- Book ratings
+- Slideshow
 
 Kene:
 
 - Wiki and Agile components
-- Photos for book series and slideshow 
+- Photos for book series
+- Slideshow 
+
+## Completed:
+- Book ratings
+- Slideshow Slides finished
 
 ## Blocking Issues:
 - Book Opening
