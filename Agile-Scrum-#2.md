@@ -30,6 +30,7 @@ Kene:
 
 ## Completed
 - Find our crystal icon
+- Collapsable Chat
 - Create a suitable colour scheme
 
 ## Blocking Issues
