@@ -27,12 +27,14 @@ Kene:
 
 - About page for the creators
 - CSS final details
+- Create Slideshow
 
 ## Completed:
 - CSS details
 - About Page
 - Improved Modal Chat
 - Profile Customization
+- Create Slideshow
 
 ## Blocking Issues:
 - Profile Changing
