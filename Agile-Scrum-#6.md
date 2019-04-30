@@ -37,7 +37,7 @@ Kene:
 ## Burndown Chart:
 ![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-30%20at%2012.45.02%20AM.png)
 
-![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-26%20at%2012.39.53%20AM.png)
+![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-30%20at%2012.37.21%20AM.png)
 ### Timeline
 * Sprint Review and Retrospective: Friday April 29th, 2019 
 * Remaining Scrums: **0**  
