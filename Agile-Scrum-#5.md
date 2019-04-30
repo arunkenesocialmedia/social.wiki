@@ -21,6 +21,7 @@ Arun:
 - Improve Modal Chat
 - Create a Personal Rating System
 - Profile Customization
+- Friends System
 
 
 Kene:
@@ -28,6 +29,9 @@ Kene:
 - About page for the creators
 - CSS final details
 - Create Slideshow
+
+## Blocking Issues:
+- Friends System
 
 ## Completed:
 - CSS details
