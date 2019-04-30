@@ -32,7 +32,7 @@ Kene:
 - Come up with a logo and theme for the website (On-Time)
 
 ## Burndown Chart:
-![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-26%20at%2012.31.31%20AM.png)
+![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-30%20at%2012.44.20%20AM.png)
 
 
 ### Timeline
