@@ -24,17 +24,19 @@
 
 Arun: 
 
-- Work on adding the page for the Books
-- Add search options
+- Work on adding the page to display Books and info on them
+- Add search options to filter through tables
 
 Kene:
 
-- Work on Facebook Login
+- Work on Facebook Login options
 - Align crystals and words on the sign in page
 
 ## Completed
-- Books Page
-- Sign-In Page
+- Books Page (On-Time)
+- Open Book & Show Info System (Early)
+- Sign-In Page (On-Time)
+- Search Bar (On-Time)
 
 ## Blocking Issues:
 - Facebook Login
