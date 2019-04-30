@@ -36,8 +36,6 @@ Kene:
 - Profile Customization
 - Create Slideshow
 
-## Blocking Issues:
-- Profile Changing
 
 ## Burndown Chart:
 ![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-26%20at%2012.25.17%20AM.png)
