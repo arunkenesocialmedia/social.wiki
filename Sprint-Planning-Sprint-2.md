@@ -16,8 +16,22 @@
 
 
 ## Brainstorming
+### Arun Main Additions 
+- Likes
+- Ratings
+- Individual Chats
+- Put in Sign-page
 
-
+### Kene Main Additions
+- Notification System/ Notification Box, i.e. "New Tweet Added by Henry", "New Book Added 'The Rule of Three'"
+- Top Rated Books Lists
+- Top Users, who have rated the most books/series
+- Polls, used to help others choose where and when they should host Meet and greets and Book Signings
+- Quizzes, trivia part, Game component, who knows the most about the books
+- Transformations CSS
+- Birthday Function with Javascript
+- Re-format tweets with CSS, Make it look like Goodreads or Facebook
+ 
 ## Product Backlog
 
 ## Product and Sprint Backlogs:
