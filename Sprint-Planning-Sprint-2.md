@@ -17,10 +17,15 @@
 
 ## Brainstorming
 ### Arun Main Additions 
-- Likes
-- Ratings
-- Individual Chats
-- Put in Sign-page
+- Liking and Replying to Previous Comments
+- Most Active Users
+- Overall Book Ratings - User Approval
+- Book-Specific Chats
+- Direct Messaging between Users
+- Sign-page Inclusion
+- Username/Password Login
+- Restyling Tweets
+- CSS Animations
 
 ### Kene Main Additions
 - Notification System/ Notification Box, i.e. "New Tweet Added by Henry", "New Book Added 'The Rule of Three'"
