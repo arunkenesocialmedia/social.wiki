@@ -28,7 +28,7 @@
 - CSS Animations
 - Book Series Slideshow (All Covers)
 - Popups when Clicking on User Images, Times, etc.
-- 
+- Mobile Compatability
 
 ### Kene Main Additions
 - Notification System/ Notification Box, i.e. "New Tweet Added by Henry", "New Book Added 'The Rule of Three'"
