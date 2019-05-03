@@ -24,8 +24,11 @@
 - Direct Messaging between Users
 - Sign-page Inclusion
 - Username/Password Login
-- Restyling Tweets
+- Restyling Tweets, Based on Instagram Layout
 - CSS Animations
+- Book Series Slideshow (All Covers)
+- Popups when Clicking on User Images, Times, etc.
+- 
 
 ### Kene Main Additions
 - Notification System/ Notification Box, i.e. "New Tweet Added by Henry", "New Book Added 'The Rule of Three'"
