@@ -1,0 +1,40 @@
+# Agile Scrum #2
+
+### May 8, 2019
+### Location: Upper Canada College Computer Science Room 001
+### Attendees
+
+```diff
++ Arun ✓
++ Kene ✓
+```
+
+## Roles:
+### **Arun:** Scrum Master
+### **Kene:** Product Owner
+
+## Agenda
+![](IMG_3268.jpg)
+Arun: 
+
+- Book Chats
+- CSS, Tweets, Book Pages
+- Like System
+
+Kene:
+
+- Notifications
+- Profile Rankings
+- Lists for Books
+
+## Completed
+
+## Burndown Chart:
+![]()
+
+
+### Timeline
+* Sprint Review and Retrospective: Friday May 27th, 2019 
+* Remaining Scrums: **4**  
+* On Track 
+
