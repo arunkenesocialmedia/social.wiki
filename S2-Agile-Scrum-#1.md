@@ -17,14 +17,18 @@
 ![](https://github.com/arunkenesocialmedia/social/blob/master/IMG_3258.jpg)
 Arun: 
 
--
+- Like System
+- Personal Messaging
+- Average Ratings
 
 Kene:
 
-- 
+- Notifications
+- Birthday Profile
 
 ## Completed
--
+- Re-vamp Tweeets CSS
+- Notifications
 
 ## Burndown Chart:
 ![]()
