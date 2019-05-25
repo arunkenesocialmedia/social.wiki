@@ -14,7 +14,7 @@
 ### **Kene:** Product Owner
 
 ## Agenda
-![](https://github.com/arunkenesocialmedia/social/blob/master/IMG_3286.jpg)
+![](https://github.com/arunkenesocialmedia/social/blob/master/IMG_3287.jpg)
 Arun: 
 
 - DM'ing
