@@ -1,4 +1,4 @@
-# Agile Scrum #2
+# Agile Scrum #3
 
 ### May 14, 2019
 ### Location: Upper Canada College Computer Science Room 001
