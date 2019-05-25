@@ -14,7 +14,7 @@
 ### **Kene:** Product Owner
 
 ## Agenda
-![](IMG_3268.jpg)
+![](https://github.com/arunkenesocialmedia/social/blob/master/IMG_3268.jpg)
 Arun: 
 
 - Book Chats
