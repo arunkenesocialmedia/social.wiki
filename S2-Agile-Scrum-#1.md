@@ -25,10 +25,9 @@ Kene:
 
 - Notifications
 - Birthday Profile
+- Re-vamp Tweets CSS
 
 ## Completed
-- Re-vamp Tweeets CSS
-- Notifications
 
 ## Burndown Chart:
 ![]()
