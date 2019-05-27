@@ -32,7 +32,7 @@ Kene:
 - Like Count
 
 ## Burndown Chart:
-![]()
+![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-05-27%20at%2012.24.07%20AM.png)
 
 
 ### Timeline
