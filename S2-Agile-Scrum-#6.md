@@ -18,9 +18,8 @@
 Arun: 
 
 - DM'ing
-- Book Chats
-- Replies
-- Titles
+- Chronological Tweets
+- CSS for Modals, Buttons
 
 Kene:
 
@@ -30,7 +29,8 @@ Kene:
 - Lists
 
 ## Completed
-
+- CSS for Modals, Buttons
+-Chronological Tweets
 
 ## Burndown Chart:
 ![]()
