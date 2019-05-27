@@ -32,6 +32,7 @@ Kene:
 
 - Notifications
 - Lists, Users
+- Titles Based on Points
 
 ## Burndown Chart:
 ![]()
