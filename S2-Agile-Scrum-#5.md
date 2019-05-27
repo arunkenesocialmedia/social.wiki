@@ -30,6 +30,7 @@ Kene:
 ## Completed
 - Profile for Friends
 - Editing Tweets
+- Contact Page
 
 ## Burndown Chart:
 ![]()
