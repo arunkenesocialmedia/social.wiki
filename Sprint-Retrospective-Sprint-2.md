@@ -19,6 +19,8 @@
 
 ![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%Shot%2019-04-30%at%12.37.21%AM.png)
 
+![](Screen Shot 2019-05-26 at 11.56.07 PM.png)
+
 ## Things We Did Good:
 - Working Outside of Class to Keep on Track
 - Staying on Task in Scrums
