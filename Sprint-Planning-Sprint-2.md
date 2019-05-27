@@ -43,10 +43,8 @@
 ## Product Backlog
 * https://docs.google.com/document/d/1ZI38sQkxGbpSrRP3X5jJ059L4SlngEL-Ki1rF5wF1Yo/edit?ts=5ce8a62d
 
-## Product and Sprint Backlogs:
-
 ## Projected Burndown Chart:
-
+![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-05-26%20at%2011.56.07%20PM.png)
 
 
 ### Timeline
