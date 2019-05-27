@@ -16,18 +16,18 @@
 ## Agenda
 ![](https://github.com/arunkenesocialmedia/social/blob/master/IMG_3258.jpg)
 Arun: 
-
+- TweetCSS
 - Like System
-- Personal Messaging
 - Average Ratings
 
 Kene:
 
 - Notifications
 - Birthday Profile
-- Re-vamp Tweets CSS
 
 ## Completed
+- Tweet CSS
+- Wiki Updated
 
 ## Burndown Chart:
 ![]()
