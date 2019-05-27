@@ -32,7 +32,8 @@
 
 ## Future Ideas:
 - Add Complete Features for Mobile
-- Book Games
+- Book Chats
+- Quizzes for Points
 - Lists of Top Users/Books
 - Private Messaging
 
