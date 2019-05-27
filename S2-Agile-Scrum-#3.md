@@ -31,7 +31,9 @@ Kene:
 ## Completed
 
 - Birthday Profile
-- 
+- Like Only Once
+- Points System
+
 ## Burndown Chart:
 ![]()
 
