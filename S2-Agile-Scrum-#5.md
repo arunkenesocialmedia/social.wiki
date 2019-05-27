@@ -17,8 +17,9 @@
 ![](https://github.com/arunkenesocialmedia/social/blob/master/IMG_3282.jpg)
 Arun: 
 
-- CSS, Re-Styling Tweets
-- Individual Messaging Score System
+- Editing Tweets
+- Friends-Only Viewable Profile
+- Contact Page
 
 Kene:
 
@@ -27,8 +28,9 @@ Kene:
 - Lists for top users, ratings
 
 ## Completed
+- Profile for Friends
+- Editing Tweets
 
-- 
 ## Burndown Chart:
 ![]()
 
