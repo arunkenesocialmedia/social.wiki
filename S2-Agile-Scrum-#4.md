@@ -33,6 +33,7 @@ Kene:
 - Notifications
 - Lists, Users
 - Titles Based on Points
+- Improved Tweet CSS more
 
 ## Burndown Chart:
 ![]()
