@@ -15,19 +15,22 @@
 
 ## Agenda
 ![](https://github.com/arunkenesocialmedia/social/blob/master/IMG_3258.jpg)
+
 Arun: 
 - TweetCSS
 - Like System
 - Average Ratings
 
 Kene:
-
 - Notifications
 - Birthday Profile
 
 ## Completed
 - Tweet CSS
 - Wiki Updated
+
+## Summary:
+Good first scrum, as it was an improvement from our slow start the last sprint. Arun was able to restructure our messages' CSS. He also got started on some larger goals included likes and average ratings! Kene dove into a notification system of alerts but did not finish this scrum. Together, we were able to update the wiki for sprint planning, in addition to our regular scrum update.
 
 ## Burndown Chart:
 ![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-05-27%20at%2012.23.48%20AM.png)
