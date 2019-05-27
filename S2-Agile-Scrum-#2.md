@@ -18,7 +18,7 @@
 Arun: 
 
 - Book Chats
-- CSS, Tweets, Book Pages
+- CSS, Book Pages
 - Like System
 
 Kene:
@@ -28,6 +28,8 @@ Kene:
 - Lists for Books
 
 ## Completed
+- Average Ratings
+- Like Count
 
 ## Burndown Chart:
 ![]()
