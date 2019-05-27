@@ -23,14 +23,15 @@ Arun:
 
 Kene:
 
-- Notifications
 - Game Feature
 - Lists for top users, ratings
 
 ## Completed
 - Profile for Friends
 - Editing Tweets
-- Contact Page
+
+## Summary:
+In this scrum, we began to finalize our website with some user experience improvements. Firstly, Arun created a feature that allowed users to view the profile of any of their friends by clicking on it. Furthermore, he developed the ability for users to edit their own tweets! Kene continued to research and work hard on his raking lists, making good progress.
 
 ## Burndown Chart:
 ![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-05-27%20at%2012.24.55%20AM.png)
