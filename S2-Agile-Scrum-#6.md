@@ -33,7 +33,7 @@ Kene:
 -Chronological Tweets
 
 ## Burndown Chart:
-![]()
+![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-05-27%20at%2012.25.18%20AM.png)
 
 
 ### Timeline
