@@ -15,11 +15,8 @@
 
 
 ## Burndown Chart:
-![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-04-30%20at%2012.37.21%20AM.png)
 
-![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%Shot%2019-04-30%at%12.37.21%AM.png)
-
-![](Screen Shot 2019-05-26 at 11.56.07 PM.png)
+![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-05-26%20at%2011.56.07%20PM.png)
 
 ## Things We Did Good:
 - Working Outside of Class to Keep on Track
