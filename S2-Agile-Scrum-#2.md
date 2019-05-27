@@ -31,6 +31,9 @@ Kene:
 - Average Ratings
 - Like Count
 
+## Summary:
+This scrum is where we really started to organize our thoughts and develop and realistic vision for our website. Arun continued his work on average book ratings, which he completed. He was also able to get likes to count, though there was still to be improved there. Kene continued working on his sizeable tasks including notifications and ranking lists. This work was good but would need to be carried over to the next scrum.
+
 ## Burndown Chart:
 ![](https://github.com/arunkenesocialmedia/social/blob/master/Screen%20Shot%202019-05-27%20at%2012.24.07%20AM.png)
 
